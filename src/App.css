@@ -708,6 +708,14 @@ html,
   background: var(--bg);
 }
 
+/* An ultrawide monitor stretches a page past reading width. */
+.pr-view-host,
+.artifact-page {
+  align-self: center;
+  width: 100%;
+  max-width: 1200px;
+}
+
 .pr-views {
   display: contents;
 }
